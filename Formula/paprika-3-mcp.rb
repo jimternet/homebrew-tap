@@ -5,21 +5,21 @@
 class Paprika3Mcp < Formula
   desc "MCP Server for creating/editing recipes in Paprika 3 with natural language"
   homepage "https://github.com/jimternet/paprika-3-mcp"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jimternet/paprika-3-mcp/releases/download/v0.5.0/paprika-3-mcp_0.5.0_darwin_amd64.zip"
-      sha256 "4b819cc4bf1bbc1f551d3748dbaf1a131ca9350c2bae6da06f02e49cd2b82960"
+      url "https://github.com/jimternet/paprika-3-mcp/releases/download/v0.6.0/paprika-3-mcp_0.6.0_darwin_amd64.zip"
+      sha256 "5c43493129c8f427110be11d4b885e3cd6fa4a5a43b136e82da991716611ed16"
 
       define_method(:install) do
         bin.install "paprika-3-mcp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jimternet/paprika-3-mcp/releases/download/v0.5.0/paprika-3-mcp_0.5.0_darwin_arm64.zip"
-      sha256 "f162c7af37b10709b5e99572456ea9b08682a16c193c99fe58efe994a7911f09"
+      url "https://github.com/jimternet/paprika-3-mcp/releases/download/v0.6.0/paprika-3-mcp_0.6.0_darwin_arm64.zip"
+      sha256 "afae1e3725aada258a2ac680db382c29574c3227b5d930d9fb402697b1f70c08"
 
       define_method(:install) do
         bin.install "paprika-3-mcp"
@@ -29,22 +29,22 @@ class Paprika3Mcp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jimternet/paprika-3-mcp/releases/download/v0.5.0/paprika-3-mcp_0.5.0_linux_amd64.zip"
-      sha256 "acc338fea269c502f30c934eaa4399e37533ed3215cc0ed884d213913d44ec3f"
+      url "https://github.com/jimternet/paprika-3-mcp/releases/download/v0.6.0/paprika-3-mcp_0.6.0_linux_amd64.zip"
+      sha256 "e6ddf96cc2fb367b13909ed7aeb45e7d8050d24f39d718d9c68fd4fb562ee6f1"
       define_method(:install) do
         bin.install "paprika-3-mcp"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/jimternet/paprika-3-mcp/releases/download/v0.5.0/paprika-3-mcp_0.5.0_linux_arm.zip"
-      sha256 "1ca0ffc577f83b82f604f6049c7492aa45f7677203149c447d487465fa0fe566"
+      url "https://github.com/jimternet/paprika-3-mcp/releases/download/v0.6.0/paprika-3-mcp_0.6.0_linux_arm.zip"
+      sha256 "66079b9194d9ebef0d35c35ca22931052b329816660da7bd49656d2774423f3c"
       define_method(:install) do
         bin.install "paprika-3-mcp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jimternet/paprika-3-mcp/releases/download/v0.5.0/paprika-3-mcp_0.5.0_linux_arm64.zip"
-      sha256 "44dd7b1a4c24fb91518bada7e3dbb6217e124165f464fadd634141e647420113"
+      url "https://github.com/jimternet/paprika-3-mcp/releases/download/v0.6.0/paprika-3-mcp_0.6.0_linux_arm64.zip"
+      sha256 "f958b52294b33955f5afbadec03068853537bc8ac41636804e1a90457407196e"
       define_method(:install) do
         bin.install "paprika-3-mcp"
       end
